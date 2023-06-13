@@ -10,6 +10,9 @@ Regarding the loading of the model, the platform allows loading the model in two
 
 **2 ->** Through a more "manual" method, where one can also use the Transformers library of Hugging Face or load the model that is on the developer's machine, specifying the name of the model to be used, as well as other important components for the use of that same model, such as the Tokenizer, among others.
 
+If you choose option 1, here is an example of how you can do it. In this case the pipeline method from the Transformers library is used.
+
+```
 from transformers import pipeline
 from typing import Tuple, List
 import torch
@@ -24,6 +27,28 @@ def init():
     )
     # Return the loaded model
     return model
+```
+
+If you choose option 2, here is an example of how you can do it.
 
 
+```
+import torch
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from django.shortcuts import render
+from django.http import JsonResponse
+from django.views.decorators.csrf import csrf_exempt
+​
+#Load the model and Tokenizer
+model_name_or_path = "distilbert-base-uncased-finetuned-sst-2-english"
+tokenizer = AutoTokenizer.from_pretrained(model_name_or_path)
+model = AutoModelForSequenceClassification.from_pretrained(model_name_or_path)
+```
 
+Once the backend that will handle the data from this script imports this file, the model is loaded and stored in memory, so you can use one of the two options presented before.
+
+# Inference Function
+
+After the step of loading the model, the Developer needs to define the inference function according to a set of annotations found in the platform documentation. 
+
+Importantly, each model type has a list of options that allow a web page to be created according to the inputs and outputs provided. If the Developer does not use any of these options, no web page will be generated.
