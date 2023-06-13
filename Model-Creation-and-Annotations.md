@@ -82,3 +82,11 @@ These two annotations in the inference function allow generating Web interfaces 
 def inference(image: bytes) -> Tuple[str, float]:
 
 def inference(image: bytes) -> List[Tuple[str, List[float]]]:
+
+**Object Detection Models**
+
+You can use this annotation in the inference function for Object Detection Models.
+
+def inference(image_bytes: bytes) -> List[Tuple[str, float, List[float]]]:
+
+# Examples of models to test
