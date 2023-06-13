@@ -80,4 +80,4 @@ Response:
 
 URL: http://ip-manager-node:8089/api/feedback/list/
 
-Endpoint: POST /<Token>/
+Endpoint: POST /*Token_Value*/
