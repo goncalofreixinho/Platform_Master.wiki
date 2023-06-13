@@ -53,7 +53,7 @@ After the step of loading the model, the Developer needs to define the inference
 
 Importantly, each model type has a list of options that allow a web page to be created according to the inputs and outputs provided. If the Developer does not use any of these options, no web page will be generated.
 
-**Text Classification Model**
+**Text Classification Models**
 
 These three annotations for the inference function will generate a Web Interface to Text Classification Models.
 
@@ -63,3 +63,22 @@ def inference(text: str) -> Tuple[str, List[float]]:
 
 def inference(text: str) -> Dict[str, Union[str,float]]:
    
+**Question Answering Models**
+
+For Question Answering models, you can use this annotation. Note that, you always need two input parameters, a context and a question.
+
+def inference(context: str, question: str) -> Dict[str, str]:
+
+**Text Generator Models**
+
+In Text Generator models, it is necessary to define as a parameter, in the inference function, the maximum size that you want the generated text to be. 
+
+def inference(prompt: str, max_length: int = 100) -> str:
+
+**Image Classification Models**
+
+These two annotations in the inference function allow generating Web interfaces of Image Classification Models.
+
+def inference(image: bytes) -> Tuple[str, float]:
+
+def inference(image: bytes) -> List[Tuple[str, List[float]]]:
