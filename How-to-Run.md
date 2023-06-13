@@ -9,4 +9,4 @@ Next, you need to clone the repository to access the developed software.
 
 `git clone https://github.com/goncalofreixinho/Platform_Master.git`
 
-For the next step to run successfully, you need to ensure that he has SSH key permissions on the machines you want to be workers in your Swarm Cluster, using the username "admin" on all machines.
+For the next step to run successfully, you need to ensure that you have SSH key permissions on the machines you want to be workers in your Swarm Cluster, using the username "admin" on all machines.
