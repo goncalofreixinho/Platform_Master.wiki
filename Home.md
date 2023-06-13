@@ -5,5 +5,6 @@ It is also intended that this architecture is developed in a heterogeneous way o
 
 
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Author: Gonçalo Freixinho - [goncalofreixinho@ua.pt](mailto:goncalofreixinho@ua.pt) - University of Aveiro
 
-![image](https://github.com/goncalofreixinho/Platform_Master/assets/50825534/12adaaf3-a04c-489d-afed-68966fd48eaa)
