@@ -13,4 +13,20 @@ Next, you need to clone the repository to access the developed software.
 
 `git clone https://github.com/goncalofreixinho/Platform_Master.git`
 
-For the next step to run successfully, you need to ensure that you have SSH key permissions on the machines you want to be workers in your Swarm Cluster, using the username "admin" on all machines.
+For the next step to run successfully, you need to ensure that you have SSH key permissions on the machines you want to be workers in your Swarm Cluster, using the username **"admin"** on all machines.
+
+Check the value of the Token.
+
+By default, the value of the database access Token is always the same. It is recommended to change this value by changing it in the "Token.env" file found in the root directory of the project.
+
+Finnally, to run the Platform, you need to execute the command ./run with some arguments:
+
+**1º Argument**: Python file for the created model.
+
+**2º Argument:** Txt file containing the IPs of the machines that will be worker nodes (each ip must be on a different line).
+
+**3º Argument:** IP that will be the manager node to start the Swarm Cluster.
+
+For example:
+
+`./run my_model.py list_ips.txt 123456789`
