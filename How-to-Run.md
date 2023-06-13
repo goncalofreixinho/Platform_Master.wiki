@@ -1,6 +1,6 @@
 This section will explain how to run the software correctly and effectively. To do this, it is necessary to follow some steps so that certain errors do not happen.
 
-**NOTE: The way this implementation was designed, allows us to achieve the scalability and flexibility wanted. If the developer wants to create a different model than the one he had already created for the first time, he must give a new run, thus creating a new cluster in which new machines are used, since Docker Swarm does not allow machines that already belong to a cluster to be added to another. This allows each model to be created separately, bringing us many advantages, as it is easier to manage the system, since we know it is only that model, and in case of failures, it is possible to debug them in a faster and more effective way.**
+**NOTE: The way this implementation was designed, allows us to achieve the desired scalability and flexibility. If the developer wants to create a different model from the one he had already created the first time, and wants to have both models in production, he must make a new execution, thus creating a new cluster in which new machines are used, since Docker Swarm does not allow machines that already belong to a cluster to be added to another. This allows each model to be created separately, bringing us many advantages, as it is easier to manage the system, since we know it is only that model, and in case of failures, it is possible to debug them in a faster and more effective way.**
 
 ***
 
