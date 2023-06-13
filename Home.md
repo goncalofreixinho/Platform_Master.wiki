@@ -1,1 +1,1 @@
-# Welcome to the Platform_Master wiki!
+# PLATFORM DOCUMENTATION
