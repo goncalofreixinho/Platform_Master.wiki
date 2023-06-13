@@ -52,3 +52,14 @@ Once the backend that will handle the data from this script imports this file, t
 After the step of loading the model, the Developer needs to define the inference function according to a set of annotations found in the platform documentation. 
 
 Importantly, each model type has a list of options that allow a web page to be created according to the inputs and outputs provided. If the Developer does not use any of these options, no web page will be generated.
+
+**Text Classification Model**
+
+These three annotations for the inference function will generate a Web Interface to Text Classification Models.
+
+def inference(text: str) -> Tuple[int, List[float]]:
+
+def inference(text: str) -> Tuple[str, List[float]]: 
+
+def inference(text: str) -> Dict[str, Union[str,float]]:
+   
