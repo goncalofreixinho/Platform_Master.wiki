@@ -6,7 +6,7 @@ The developer can develop a particular model in Python with the name he wants, w
 
 Regarding the loading of the model, the platform allows loading the model in two ways: 
 
-**1 ->** The model can be loaded using the pipeline method of the Transformers library, which facilitates the loading and the use of pre-trained linguistic models.
+**1 ->** The model can be loaded using the pipeline method of the Transformers library, which facilitates the loading and the use of pre-trained linguistic models. If you choose to use this approach, it is mandatory that the load part of the model is inside a def init() function.
 
 **2 ->** Through a more "manual" method, where one can also use the Transformers library of Hugging Face or load the model that is on the developer's machine, specifying the name of the model to be used, as well as other important components for the use of that same model, such as the Tokenizer, among others.
 
