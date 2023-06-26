@@ -30,3 +30,13 @@ Finnally, to run the Platform, you need to execute the command ./run with some a
 For example:
 
 `./run my_model.py list_ips.txt 123456789`
+
+----------------------------------------------------------------------------------------------------------------
+**NOTE:** If you want to terminate the Swarm Cluster, simply type the following command on all machines that are Workers in the Swarm Cluster.
+
+
+`docker swarm leave`
+
+And then do the following command on the Swarm Cluster Manager Machine.
+
+`docker swarm leave --force`
